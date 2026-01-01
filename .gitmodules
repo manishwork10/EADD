@@ -1,0 +1,6 @@
+[submodule "Web_User_finder"]
+	path = Web_User_finder
+	url = https://github.com/manishwork10/Web_User_finder.git
+[submodule "Web_User_finder_3Tier_Architecture"]
+	path = Web_User_finder_3Tier_Architecture
+	url = git@github.com:manishwork10/Web_User_finder_3Tier_Architecture.git
